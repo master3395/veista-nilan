@@ -34,9 +34,9 @@ This integration does **not** sync week/year programs. HA climate writes can fig
 - **Nordic XL hybrid:** community parity (mark007 map). See [compact-p-nordic-xl.md](compact-p-nordic-xl.md).
 - **2015 legacy:** MVP from the 20150826 PDF; percent fan on 4747 (not 101–104).
 
-Current integration version: **1.3.24**.
+Current integration version: **1.3.25**.
 
-Ethernet / dual-path limits (bypass status-only, DHW dial vs tank, YAML coils): [ethernet-limits.md](ethernet-limits.md). Panel vs Home Assistant writes: [ha-panel-coexistence.md](ha-panel-coexistence.md). Repo vs live site records: [ha-site-records.md](ha-site-records.md). Validated on HA Core **2026.11.0** / OS **18.5.rc1**.
+Ethernet / dual-path limits (bypass status-only, DHW dial vs tank, YAML coils): [ethernet-limits.md](ethernet-limits.md). YAML plus integration migration: [../dual-path-migration.md](../dual-path-migration.md). Smoke checklist: [smoke-matrix.md](smoke-matrix.md). Panel vs Home Assistant writes: [ha-panel-coexistence.md](ha-panel-coexistence.md). Repo vs live site records: [ha-site-records.md](ha-site-records.md). Validated on HA Core **2026.11.0** / OS **18.5.rc1**.
 
 Hardware drawings for Compact P Køl Polar/Nordic/Arctic XL: [hardware/](hardware/).
 

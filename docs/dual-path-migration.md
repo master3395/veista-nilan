@@ -54,9 +54,9 @@ Entity ids follow the **device name** you set in the config flow (example below 
 | Fan | `sensor.nilan_cts700_nordic_fan_speed_percent` | |
 | Control / system mode | `sensor.nilan_cts700_nordic_control_state` | YAML `sensor.system_state` |
 | Bypass status | `binary_sensor.nilan_cts700_nordic_bypass_flap` + `sensor.nilan_cts700_nordic_bypass_damper_percent` | `switch.bypass_damper` (unavailable / write unreliable) |
-| DHW tank | `water_heater.nilan_cts700_nordic_top_water_heater` (current temp) | Ethernet dial alone as “tank target” |
+| DHW tank | `water_heater.nilan_cts700_nordic_top_water_heater` (current temp) | Ethernet dial alone as "tank target" |
 
-Hardware limits (bypass write, DHW dial cap, installer auth): [docs/cts700/ethernet-limits.md](../docs/cts700/ethernet-limits.md).
+Hardware limits (bypass write, DHW dial cap, installer auth): [cts700/ethernet-limits.md](cts700/ethernet-limits.md).
 
 ## Step 5: Validate
 
