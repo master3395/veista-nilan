@@ -6,7 +6,7 @@ from datetime import datetime
 
 from pymodbus.client import ModbusTcpClient
 
-HOST = "192.168.1.50"
+HOST = "192.168.1.50"  # replace with your unit IP; never commit a live LAN address
 PORT = 502
 UNIT = 1
 
