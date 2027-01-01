@@ -47,6 +47,35 @@ modbus:
         input_type: holding
         data_type: uint16
 
+      - name: Nilan Nordic Start Anti Legionella
+        unique_id: nilan_nordic_start_anti_legionella
+        slave: 1
+        address: 20480
+        input_type: holding
+        data_type: uint16
+        # Manual start flag. Do not pulse this from YAML while the Nilan integration is active.
+
+      - name: Nilan Nordic Automatic Anti Legionella
+        unique_id: nilan_nordic_auto_anti_legionella
+        slave: 1
+        address: 20481
+        input_type: holding
+        data_type: uint16
+
+      - name: Nilan Nordic Legionella Day
+        unique_id: nilan_nordic_legionella_day
+        slave: 1
+        address: 20482
+        input_type: holding
+        data_type: uint16
+
+      - name: Nilan Nordic Anti Legionella Time
+        unique_id: nilan_nordic_anti_legionella_time
+        slave: 1
+        address: 20483
+        input_type: holding
+        data_type: uint16
+
       - name: Nilan Nordic Scalding Protection
         unique_id: nilan_nordic_scalding
         slave: 1

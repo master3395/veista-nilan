@@ -8,6 +8,8 @@ Validated against Home Assistant OS installs including **Core 2026.11.0**, **Sup
 
 When the Nilan custom component hub is active for a unit, **pause or disable** the overlapping YAML Modbus hub for that same host. Compact P Ethernet often allows only one overlapping Modbus client.
 
+Home Assistant polling does **not** factory-lock the CTS700 wall panel. The panel remains the native HMI. Last write wins on shared registers. Panel fallback and leftover YAML **unavailable** entities: [ha-panel-coexistence.md](ha-panel-coexistence.md).
+
 | Source | Use for |
 |---|---|
 | Nilan integration (CTS700 Compact P Nordic XL) | Room climate, fan steps, temps, humidity, filters, DHW water heaters, bypass **status** |

@@ -27,3 +27,5 @@ Typical CTS602 unit id is **30** (confirm on your unit).
 
 - Prefer a single Home Assistant poller on CTS700; multiple pollers can overload the controller.
 - Hide unused entities in the UI when a feature (CO2, GEO / slave 4, floor heating) is not installed.
+- Native Ethernet CTS700 does not need a USR-W630 or other RS485 bridge. That hardware is for CTS602 / RTU installs.
+- Home Assistant and the CTS700 wall panel can coexist. Stop the Home Assistant poller if the panel must be the only writer. See [cts700/ha-panel-coexistence.md](cts700/ha-panel-coexistence.md).

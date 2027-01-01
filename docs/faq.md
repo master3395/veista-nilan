@@ -15,6 +15,10 @@ When the YAML hub is disabled, YAML coils/switches (for example `switch.bypass_d
 
 Also: do **not** name a YAML Modbus hub bare `nilan`. That name matches this integration’s domain and can blank config-flow menu labels. Use something like `nilan_compactpc` or `nilan_cts700` instead. The integration’s internal hub is always prefixed (`nilan_hub_…`) so it does not fight your YAML hub name.
 
+## Does Home Assistant lock the CTS700 panel?
+
+**No exclusive lock.** Home Assistant is a Modbus client. The CTS700 controller and wall panel stay the native control surface. Last write wins, so a Home Assistant fan or setpoint write can remain until the panel or Home Assistant changes it again. If you need the panel as the only writer, stop the Home Assistant poller (integration or host). Closing a browser is not enough. Details: [cts700/ha-panel-coexistence.md](cts700/ha-panel-coexistence.md).
+
 ## Why were Select Controller Board labels blank?
 
 Usually a YAML Modbus hub named `nilan`. Rename the hub and reload Modbus / restart HA, then open Add hub again. Upstream CTS602-only flows did not show the new board/confirm menus, so the clash was less visible there.
