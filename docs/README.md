@@ -25,6 +25,7 @@ Years are **document / map eras**, not exact first-build dates.
 ## Shared topics
 
 - [Hardware and connection](hardware.md)
+- [CTS700 panel and Home Assistant coexistence](cts700/ha-panel-coexistence.md)
 - [Installation](installation.md)
 - [Manufacturer manuals (official links)](manuals.md)
 - [Dashboards (Nilan only)](dashboards.md)

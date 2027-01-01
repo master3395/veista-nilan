@@ -63,6 +63,8 @@ views:
               - number.nilan_cts700_nordic_hot_water_pause_days
               - switch.nilan_cts700_nordic_automatic_anti_legionella
               - select.nilan_cts700_nordic_legionella_day
+              - number.nilan_cts700_nordic_anti_legionella_time
+              - switch.nilan_cts700_nordic_start_anti_legionella
           - type: entities
             title: Ventilation and Polar
             entities:
@@ -78,6 +80,8 @@ views:
             content: |
               DHW: tank temperature is water heater **current**, not the Ethernet dial
               (often capped near 25.5 C). See docs/cts700/ethernet-limits.md.
+              Manual anti-legionella is holding **20480**
+              (`switch.*_start_anti_legionella`). Do not start a second cycle if one is already running.
               Heating action tracks compressor effort (hysteresis), not a continuous mode band.
               When heat_pump is on, read Panel operating mode (5432) to see DHW vs air heat vs cool.
           - type: history-graph
