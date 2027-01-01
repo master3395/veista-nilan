@@ -18,7 +18,7 @@ Validated on **Home Assistant OS** with:
 
 Home Assistant **2026.11+** shows the former HACS store UI as **Marketplace** (sidebar / deep links under `/marketplace/...`). The package metadata still lives in [`hacs.json`](../hacs.json); older Core builds still label the same flow **HACS**. Steps below use **Marketplace** first, with HACS notes for pre-2026.11.
 
-CTS700 Compact P Nordic: pause overlapping YAML Modbus for the same unit, then use the Nilan hub. Bypass is status-only over Ethernet; see [cts700/ethernet-limits.md](cts700/ethernet-limits.md).
+CTS700 Compact P Nordic: pause overlapping YAML Modbus for the same unit, then use the Nilan hub. Bypass is status-only over Ethernet; see [cts700/ethernet-limits.md](cts700/ethernet-limits.md). Full dual-path steps: [dual-path-migration.md](dual-path-migration.md).
 
 ## Marketplace / HACS (upstream / default store)
 

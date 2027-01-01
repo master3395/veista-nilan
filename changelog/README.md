@@ -6,7 +6,8 @@ GitHub Releases: https://github.com/master3395/veista-nilan/releases
 
 | Version | Date | Summary | Notes |
 |---|---|---|---|
-| [1.3.24](1.3.24.md) | 01/01/2027 | Remove live LAN host from operator probe scripts | Pending release |
+| [1.3.25](1.3.25.md) | 01/01/2027 | Remove leftover `to-do/` folder from the published tree | Pending release |
+| [1.3.24](1.3.24.md) | 01/01/2027 | Remove live LAN host from operator probe scripts | [Release](https://github.com/master3395/veista-nilan/releases/tag/v1.3.24) |
 | [1.3.23](1.3.23.md) | 01/01/2027 | CTS700 panel coexistence docs + Nordic anti-legionella dashboard | [Release](https://github.com/master3395/veista-nilan/releases/tag/v1.3.23) |
 | [1.3.22](1.3.22.md) | 07/11/2026 | Nordic panel operating mode (DHW vs Heating vs Cooling) | [Release](https://github.com/master3395/veista-nilan/releases/tag/v1.3.22) |
 | [1.3.21](1.3.21.md) | 07/11/2026 | Nordic gaps + HVAC heating hysteresis (mark007) | [Release](https://github.com/master3395/veista-nilan/releases/tag/v1.3.21) |
@@ -44,4 +45,5 @@ Upstream baseline before this fork’s 1.3.x line: **1.2.28** ([veista/nilan](ht
 
 - [CTS700 era matrix](../docs/cts700/README.md)
 - [Installation](../docs/installation.md)
-- [Smoke matrix (1.3.5)](../to-do/CTS700-SMOKE-MATRIX.md)
+- [Smoke matrix](../docs/cts700/smoke-matrix.md)
+- [Dual-path migration](../docs/dual-path-migration.md)

@@ -27,6 +27,8 @@ Years are **document / map eras**, not exact first-build dates.
 - [Hardware and connection](hardware.md)
 - [CTS700 panel and Home Assistant coexistence](cts700/ha-panel-coexistence.md)
 - [Installation](installation.md)
+- [Dual-path YAML Modbus and Nilan migration](dual-path-migration.md)
+- [CTS700 smoke matrix](cts700/smoke-matrix.md)
 - [Manufacturer manuals (official links)](manuals.md)
 - [Dashboards (Nilan only)](dashboards.md)
 - [CTS700 AI packages (optional)](cts700-ai/README.md)

@@ -21,7 +21,7 @@ Reference / fallback Home Assistant **Modbus** YAML aligned with this fork’s P
 
 ## Dual-path guide (integration + YAML)
 
-Use **one register truth** from a live probe (see `to-do/probe_registers.ps1` or integration setup probe):
+Use **one register truth** from the integration setup probe (adding a Nilan config entry). Full dual-path steps: [docs/dual-path-migration.md](../docs/dual-path-migration.md).
 
 | Path | Best for |
 |------|----------|
@@ -30,7 +30,7 @@ Use **one register truth** from a live probe (see `to-do/probe_registers.ps1` or
 
 **Migration split (recommended on an existing YAML site):**
 
-1. Probe the unit once (PowerShell script in `to-do/` or add Nilan config entry).
+1. Probe the unit once by adding a Nilan config entry (setup probe stores `dead_registers`).
 2. Upgrade Nilan via Marketplace (HA 2026.11+) or HACS (older) to **1.3.13+**.
 3. **Comment out** YAML Modbus sensors/climates that duplicate integration entities (room, filter, fan, temps, DHW).
 4. Add Nilan config entry (TCP, board CTS700 Nordic or auto-detect). Probe stores `dead_registers`.

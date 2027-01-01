@@ -100,7 +100,7 @@ Open a GitHub issue with the **Unsupported device / register dump** template.
 1. Fork and create a topic branch from the branch you intend to improve.
 2. Keep CTS602 behavior unchanged unless the PR is explicitly about CTS602.
 3. Prefer small, focused commits with a clear why.
-4. Update [`docs/`](docs/README.md) when you add or change device support.
+4. Update [`docs/`](docs/README.md) when you add or change device support. Keep leftover operator notes, probe scripts, and comment drafts out of the published tree.
 5. Do not put secrets, real LAN IPs, or credentials in commits or issue text.
 6. Do not use em dash characters (Unicode U+2014) in user-facing docs or README copy for this fork.
 

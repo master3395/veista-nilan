@@ -1,4 +1,4 @@
-# CTS700 / CTS602 smoke matrix (1.3.5)
+# CTS700 / CTS602 smoke matrix
 
 Manual checklist after Nordic / era work. One poller per unit.
 
@@ -15,7 +15,7 @@ Probe order: CTS602 → Nordic → 2018+ → legacy.
 
 ## Checks
 
-### 2018+ Compact P (your unit)
+### 2018+ Compact P
 
 - [ ] Config entry board = `CTS700`
 - [ ] Fan climate write changes holding **21771** percent (not 4747 steps)
@@ -24,7 +24,7 @@ Probe order: CTS602 → Nordic → 2018+ → legacy.
 - [ ] T8 / preheater sensor present if **20296** answers
 - [ ] No Nordic-only entities broken (filter alarm 5168 not required)
 
-### Nordic XL (mark007)
+### Nordic XL
 
 - [ ] Config entry board = `CTS700_NORDIC` (or Auto-detect picks it when 4747∈101..104)
 - [ ] Fan steps write **101–104** on **4747**
@@ -51,3 +51,4 @@ Probe order: CTS602 → Nordic → 2018+ → legacy.
 - [ ] YAML Modbus file from `modbus_yaml/` not active while Nilan integration polls same host
 - [ ] Only one YAML file loaded if using Modbus package
 - [ ] Week program note understood (no sync; can fight HA writes)
+- [ ] Dual-path sites follow [../dual-path-migration.md](../dual-path-migration.md)

@@ -50,7 +50,7 @@ Years below are **document / map eras** (Nilan Modbus PDFs, drawings, current pr
 
 Catalog: [docs/catalog](docs/catalog/bolig-matrix.md) · Commercial research: [docs/naering](docs/naering/README.md)
 
-Shared: [Hardware](docs/hardware.md) · [Installation](docs/installation.md) · [Dashboards](docs/dashboards.md) · [FAQ](docs/faq.md)
+Shared: [Hardware](docs/hardware.md) · [Installation](docs/installation.md) · [Dual-path](docs/dual-path-migration.md) · [Dashboards](docs/dashboards.md) · [FAQ](docs/faq.md)
 
 ## CTS602 models
 
